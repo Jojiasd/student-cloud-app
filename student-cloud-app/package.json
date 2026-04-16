@@ -1,0 +1,12 @@
+{
+  "name": "student-cloud-app",
+  "version": "1.0.0",
+  "description": "Student POST GET Cloud App using Vercel Blob",
+  "main": "index.js",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "@vercel/blob": "^0.23.0"
+  }
+}
